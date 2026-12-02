@@ -1,6 +1,6 @@
 # $CHILL — Daily Shareholder Report
 
-### Netflix and Chill · Report to Shareholders · 2026-12-01
+### Netflix and Chill · Report to Shareholders · 2026-12-02
 
 > **Corporate objective:** acquire a controlling interest in Netflix (NFLX).
 > Netflix has **4,220,000,000** shares outstanding; a majority
@@ -13,7 +13,7 @@
 
 | Metric | Value |
 |---|---|
-| **NFLX under $CHILL control** | **135.89 NFLX** (~$8,359) |
+| **NFLX under $CHILL control** | **135.89 NFLX** (~$8,335) |
 | Stake in Netflix | 0.000003220% of shares outstanding |
 | Progress to controlling interest | 0.0000064% of 2,120,000,000 |
 | Shares remaining to majority | 2,119,999,864 NFLX |
@@ -22,9 +22,9 @@
 
 | Holding | NFLX | USD |
 |---|---|---|
-| Treasury (protocol-owned liquidity) | 15.81 | $973 |
-| Dividends distributed to shareholders | 120.07 | $7,386 |
-| **Total NFLX controlled** | **135.89** | **$8,359** |
+| Treasury (protocol-owned liquidity) | 15.81 | $970 |
+| Dividends distributed to shareholders | 120.07 | $7,365 |
+| **Total NFLX controlled** | **135.89** | **$8,335** |
 
 ## Last 24 hours
 
@@ -45,10 +45,10 @@
 | Shares outstanding ($CHILL) | 1,000,000,000 |
 | Market capitalization | $3,842 |
 | $CHILL price | $0.00000384 |
-| NFLX price | $61.51 |
-| Lifetime volume | 12,007.45 NFLX (~$738,619) |
+| NFLX price | $61.34 |
+| Lifetime volume | 12,007.45 NFLX (~$736,508) |
 | Lifetime transactions | 8,671 (4,854 buys / 3,817 sells) |
-| Days since IPO (launch) | 134 |
+| Days since IPO (launch) | 135 |
 
 ## Per-share metrics
 
@@ -59,7 +59,7 @@
 
 ---
 
-*Report generated 2026-12-01 04:23 UTC · block 127,068,975 · data via the Sentry-Robinhood
+*Report generated 2026-12-02 12:10 UTC · block 128,144,413 · data via the Sentry-Robinhood
 subgraph and Robinhood Chain explorer.*
 
 **Disclaimer:** $CHILL is an independent, community-driven **parody** token. It is
