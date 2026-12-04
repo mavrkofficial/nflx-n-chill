@@ -1,6 +1,6 @@
 # $CHILL — Daily Shareholder Report
 
-### Netflix and Chill · Report to Shareholders · 2026-12-03
+### Netflix and Chill · Report to Shareholders · 2026-12-04
 
 > **Corporate objective:** acquire a controlling interest in Netflix (NFLX).
 > Netflix has **4,220,000,000** shares outstanding; a majority
@@ -13,7 +13,7 @@
 
 | Metric | Value |
 |---|---|
-| **NFLX under $CHILL control** | **135.82 NFLX** (~$8,046) |
+| **NFLX under $CHILL control** | **135.82 NFLX** (~$7,878) |
 | Stake in Netflix | 0.000003218% of shares outstanding |
 | Progress to controlling interest | 0.0000064% of 2,120,000,000 |
 | Shares remaining to majority | 2,119,999,864 NFLX |
@@ -22,18 +22,18 @@
 
 | Holding | NFLX | USD |
 |---|---|---|
-| Treasury (protocol-owned liquidity) | 15.74 | $933 |
-| Dividends distributed to shareholders | 120.08 | $7,114 |
-| **Total NFLX controlled** | **135.82** | **$8,046** |
+| Treasury (protocol-owned liquidity) | 15.74 | $913 |
+| Dividends distributed to shareholders | 120.08 | $6,965 |
+| **Total NFLX controlled** | **135.82** | **$7,878** |
 
 ## Last 24 hours
 
 | Metric | Value |
 |---|---|
-| Trading volume | 0.07 NFLX (~$4) |
-| Net NFLX accumulated | -0.07 NFLX |
-| Dividends generated | 0.0007 NFLX |
-| Transactions | 1 (0 buys / 1 sells) |
+| Trading volume | 0.00 NFLX (~$0) |
+| Net NFLX accumulated | 0.00 NFLX |
+| Dividends generated | 0.0000 NFLX |
+| Transactions | 0 (0 buys / 0 sells) |
 | $CHILL price change | -2.8% |
 
 ## Shareholder & market data
@@ -45,10 +45,10 @@
 | Shares outstanding ($CHILL) | 1,000,000,000 |
 | Market capitalization | $3,736 |
 | $CHILL price | $0.00000374 |
-| NFLX price | $59.24 |
-| Lifetime volume | 12,007.52 NFLX (~$711,366) |
+| NFLX price | $58.01 |
+| Lifetime volume | 12,007.52 NFLX (~$696,512) |
 | Lifetime transactions | 8,672 (4,854 buys / 3,818 sells) |
-| Days since IPO (launch) | 136 |
+| Days since IPO (launch) | 138 |
 
 ## Per-share metrics
 
@@ -59,7 +59,7 @@
 
 ---
 
-*Report generated 2026-12-03 16:12 UTC · block 129,115,685 · data via the Sentry-Robinhood
+*Report generated 2026-12-04 21:46 UTC · block 130,151,060 · data via the Sentry-Robinhood
 subgraph and Robinhood Chain explorer.*
 
 **Disclaimer:** $CHILL is an independent, community-driven **parody** token. It is
