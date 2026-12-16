@@ -13,8 +13,8 @@
 
 | Metric | Value |
 |---|---|
-| **NFLX under $CHILL control** | **149.76 NFLX** (~$8,784) |
-| Stake in Netflix | 0.000003549% of shares outstanding |
+| **NFLX under $CHILL control** | **150.32 NFLX** (~$8,990) |
+| Stake in Netflix | 0.000003562% of shares outstanding |
 | Progress to controlling interest | 0.0000071% of 2,120,000,000 |
 | Shares remaining to majority | 2,119,999,850 NFLX |
 
@@ -22,44 +22,44 @@
 
 | Holding | NFLX | USD |
 |---|---|---|
-| Treasury (protocol-owned liquidity) | 29.52 | $1,732 |
-| Dividends distributed to shareholders | 120.23 | $7,052 |
-| **Total NFLX controlled** | **149.76** | **$8,784** |
+| Treasury (protocol-owned liquidity) | 30.08 | $1,799 |
+| Dividends distributed to shareholders | 120.24 | $7,191 |
+| **Total NFLX controlled** | **150.32** | **$8,990** |
 
 ## Last 24 hours
 
 | Metric | Value |
 |---|---|
-| Trading volume | 9.22 NFLX (~$541) |
-| Net NFLX accumulated | 8.29 NFLX |
-| Dividends generated | 0.0922 NFLX |
-| Transactions | 10 (7 buys / 3 sells) |
-| $CHILL price change | +52.4% |
+| Trading volume | 9.05 NFLX (~$541) |
+| Net NFLX accumulated | 8.65 NFLX |
+| Dividends generated | 0.0905 NFLX |
+| Transactions | 11 (7 buys / 4 sells) |
+| $CHILL price change | +58.2% |
 
 ## Shareholder & market data
 
 | Metric | Value |
 |---|---|
 | Shareholders of record | n/a |
-| Lifetime unique participants | 1858 |
+| Lifetime unique participants | 1859 |
 | Shares outstanding ($CHILL) | 1,000,000,000 |
-| Market capitalization | $7,817 |
-| $CHILL price | $0.00000782 |
-| NFLX price | $58.65 |
-| Lifetime volume | 12,023.16 NFLX (~$705,205) |
-| Lifetime transactions | 8,695 (4,870 buys / 3,825 sells) |
-| Days since IPO (launch) | 149 |
+| Market capitalization | $8,117 |
+| $CHILL price | $0.00000812 |
+| NFLX price | $59.81 |
+| Lifetime volume | 12,024.06 NFLX (~$719,105) |
+| Lifetime transactions | 8,699 (4,872 buys / 3,827 sells) |
+| Days since IPO (launch) | 150 |
 
 ## Per-share metrics
 
 | Metric | Value |
 |---|---|
-| NFLX backing per 1M $CHILL | 0.149756 NFLX |
-| Dividends per 1M $CHILL | 0.120232 NFLX |
+| NFLX backing per 1M $CHILL | 0.150316 NFLX |
+| Dividends per 1M $CHILL | 0.120241 NFLX |
 
 ---
 
-*Report generated 2026-12-16 06:52 UTC · block 139,301,647 · data via the Sentry-Robinhood
+*Report generated 2026-12-16 21:59 UTC · block 139,827,433 · data via the Sentry-Robinhood
 subgraph and Robinhood Chain explorer.*
 
 **Disclaimer:** $CHILL is an independent, community-driven **parody** token. It is
